@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="260" viewBox="0 0 1280 260">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="0.6" stop-color="#1e1b4b"/>
+      <stop offset="1" stop-color="#134e4a"/>
+    </linearGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#93c5fd"/>
+      <stop offset="0.5" stop-color="#c4b5fd"/>
+      <stop offset="1" stop-color="#6ee7b7"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.05"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="260" rx="22" fill="url(#bg)"/>
+  <rect width="1280" height="260" rx="22" fill="url(#grid)"/>
+  <circle cx="1130" cy="40" r="140" fill="#8b5cf6" fill-opacity="0.18"/>
+  <circle cx="120" cy="250" r="160" fill="#3b82f6" fill-opacity="0.16"/>
+  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" text-anchor="middle">
+    <text x="640" y="88" font-size="22" fill="#cbd5e1">Hi there, I'm</text>
+    <text x="640" y="152" font-size="64" font-weight="800" fill="url(#name)">Kavya Prajapati</text>
+    <text x="640" y="196" font-size="22" font-weight="600" fill="#e2e8f0">Computer Engineering Student · Web Developer · AI Builder</text>
+    <text x="640" y="228" font-size="16" fill="#94a3b8">Next.js · React · TypeScript · Python · Local LLMs</text>
+  </g>
+</svg>
